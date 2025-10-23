@@ -1,16 +1,16 @@
 # 👋 Hi, I'm Nanduri S S L N Jayanth  
 
 🎯 **Data Analyst | Power BI | Excel | SQL | Tableau | Python | ML & AI Enthusiast**  
-🔍 Turning complex data into simple, actionable insights that drive decisions.  
+🔍 Turning complex data into simple, actionable insights that drive business decisions.  
 
 ---
 
 ## 💼 About Me  
 - 📊 Passionate about **Data Analytics and Business Intelligence**  
 - 🧩 Skilled in **Data Cleaning, Visualization, and Automation**  
-- ⚡ Love building **end-to-end dashboards** that tell data stories  
+- ⚡ Love building **End-to-End Dashboards** that tell data stories  
 - 💻 Constantly learning and integrating **AI tools** into analytics workflows  
-- 🚀 Open to collaborations, portfolio feedback, and professional opportunities  
+- 🚀 Open to Collaborations, Portfolio Feedback, and Professional Opportunities  
 
 ---
 
