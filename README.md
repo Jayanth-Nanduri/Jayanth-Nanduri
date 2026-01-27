@@ -34,19 +34,19 @@
 
 ## 🧰 Tech Stack
 
-### Tools
-<p align="left">
+🔹 **Tools**
+<div align="left" style="margin-left: 22px;">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-</p>
+</div>
 
-### Languages
-<p align="left">
+🔹 **Languages**
+<div align="left" style="margin-left: 22px;">
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB" />
-</p>
+</div>
 
 ---
 
@@ -98,17 +98,17 @@ Lack of visibility into regional sales performance and product-level profitabili
 
 ---
 
-## 🔗 Connect With Me
+## <span style="color:#0A66C2;">🔗</span> Connect With Me
 
 <p>
   <a href="https://www.linkedin.com/in/jayanth-nanduri" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn%20%20%20%20%20-Jayanth%20Nanduri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN%20%20%20%20-JAYANTH%20NANDURI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
 <p>
   <a href="mailto:jayanthnanduri62@gmail.com">
-    <img src="https://img.shields.io/badge/Email%20%20%20%20%20%20%20-jayanthnanduri62@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL%20%20%20%20%20%20-JAYANTHNANDURI62@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
