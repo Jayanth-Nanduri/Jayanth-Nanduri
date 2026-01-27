@@ -5,15 +5,6 @@
 
 ---
 
-## ⚡ Recruiter Snapshot
-
-- 🎯 **Target Roles:** Data Analyst | BI Analyst | Junior Data Scientist  
-- 📍 **Location:** India | Open to Remote  
-- 🧠 **Core Strengths:** SQL • Power BI • Excel • Business Storytelling  
-- 🏆 **Certifications:** SQL | Python | AI Tools | Power BI (in progress)
-
----
-
 ## 🧠 About Me
 
 - 📊 Passionate about **Data Analytics and Business Intelligence**
@@ -24,28 +15,37 @@
 
 ---
 
+## ⚡ Recruiter Snapshot
+
+- 🎯 **Target Roles:** Data Analyst | BI Analyst | Reporting / MIS Analyst | Product / Data Operations Analyst
+- 📍 **Location:** India | Open to Remote  
+- 🧠 **Core Strengths:** SQL • Power BI • Excel • Business Storytelling
+
+---
+
 ## 📌 Analytics Impact
 
-- 📈 Built **Power BI dashboards** tracking 20+ KPIs, reducing manual reporting by **~60%**
-- 🧮 Wrote and optimized **SQL queries** using joins, CTEs & window functions on large datasets
-- 📊 Developed **Excel KPI reports** using Power Query, Pivot Tables & automation
+- 📈 Built **Power BI Dashboards** tracking 50+ KPIs, reducing manual reporting by **~60%**
+- 🧮 Wrote and optimized **SQL Queries** using Joins, CTEs & Window Functions on large datasets
+- 📊 Created **Excel-based KPI Reports** using Power Query, Pivot Tables, Power Pivot, and Automation
 - 🤖 Performed **Python-based EDA** and basic ML for customer segmentation and trend analysis
 
 ---
 
 ## 🧰 Tech Stack
 
-### 🔹 Tools
+### Tools
 <p align="left">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
 </p>
 
-### 🔹 Languages
+### Languages
 <p align="left">
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB" />
 </p>
 
 ---
@@ -53,9 +53,9 @@
 ## 🧩 Skill Depth
 
 - **SQL:** Joins, CTEs, Subqueries, Window Functions, Query Optimization  
-- **Power BI:** Data Modeling, DAX, KPIs, Drill-through, Tooltips, Bookmarks  
-- **Excel:** Power Query, Pivot Tables, Dynamic Dashboards  
-- **Python:** Pandas, NumPy, EDA, ML fundamentals
+- **Power BI:** Data Modeling, DAX, KPIs, AI Visuals, Drill-through, Tooltips, Bookmarks  
+- **Excel:** Power Query, Pivot Tables, Power Pivot, Dynamic Dashboards  
+- **Python:** Pandas, NumPy, EDA, ML Fundamentals
 
 ---
 
@@ -92,20 +92,23 @@ Lack of visibility into regional sales performance and product-level profitabili
 ## 🤝 How I Work
 
 - Translate vague business problems into **clear analytical questions**
-- Focus on **decision-ready insights**, not just visuals
-- Communicate findings clearly to **non-technical stakeholders**
-- Build dashboards that are **maintainable and scalable**
+- Focus on **Decision-ready Insights**, not just visuals
+- Communicate findings clearly to **Non-Technical Stakeholders**
+- Build dashboards that are **Maintainable and Scalable**
 
 ---
 
 ## 🔗 Connect With Me
 
-<p align="left">
+<p>
   <a href="https://www.linkedin.com/in/jayanth-nanduri" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Jayanth%20Nanduri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn%20%20%20%20%20-Jayanth%20Nanduri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+</p>
+
+<p>
   <a href="mailto:jayanthnanduri62@gmail.com">
-    <img src="https://img.shields.io/badge/Email-jayanthnanduri62@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email%20%20%20%20%20%20%20-jayanthnanduri62@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
