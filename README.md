@@ -34,19 +34,16 @@
 
 ## 🧰 Tech Stack
 
-🔹 **Tools**
-<div align="left" style="margin-left: 22px;">
+- **🔹 Tools**  
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-</div>
-
-🔹 **Languages**
-<div align="left" style="margin-left: 22px;">
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+
+- **🔹Languages**  
+  
+  <img src="https://img.shields.io/badge/SQL-4A4A4A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB" />
-</div>
 
 ---
 
