@@ -90,16 +90,14 @@ Lack of visibility into regional sales performance and product-level profitabili
 ---
 
 ## <span style="color:#0A66C2;">🔗</span> Connect With Me
-
 <p>
   <a href="https://www.linkedin.com/in/jayanth-nanduri" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN%20%20%20%20-JAYANTH%20NANDURI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LINKEDIN-JAYANTH%20NANDURI-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
-
 <p>
   <a href="mailto:jayanthnanduri62@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL%20%20%20%20%20%20-JAYANTHNANDURI62@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/EMAIL%20%20%20%20%20%20%20%20-JAYANTHNANDURI62@GMAIL.COM-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
