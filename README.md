@@ -34,13 +34,13 @@
 
 ## 🧰 Tech Stack
 
-### 🔹 **Tools**
+### **Tools**
 
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" /> <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge" /> <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge" />
      
-### 🔹 **Languages**  
+### **Languages**  
 
-  <img src="https://img.shields.io/badge/SQL-B22222?style=for-the-badge" /> <img src="https://img.shields.io/badge/Python-1134A6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-B22222?style=for-the-badge" />  <img src="https://img.shields.io/badge/Python-1134A6?style=for-the-badge" />
 
 ---
 
@@ -77,9 +77,9 @@ Lack of visibility into regional sales performance and product-level profitabili
 > 📌 My GitHub focuses on **analytics case studies, reproducible dashboards, and SQL logic** — not generic scripts.
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jayanth-Nanduri&show_icons=true&theme=radical&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jayanth-Nanduri&layout=compact&theme=radical&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Jayanth-Nanduri&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
 </p>
+
 
 ---
 
